@@ -1,0 +1,22 @@
+input,value
+"Public debt (market value, $M)",4512.35
+"Private debt incl. current LTD (book value, $M)",1126
+Market value of debt ($M),5638.35
+"Share price ($, Apr 18 2025)",994.5
+Diluted shares (M),444.89
+Market value of equity ($M),442443.105
+Weight of debt,0.0126
+Weight of equity,0.9874
+Risk-free rate (10-yr Treasury),0.0433
+Unlevered beta,0.626
+Levered beta,0.632
+Adjusted beta,0.754
+Implied MRP - EPS,0.0127
+Implied MRP - cash flow per share (used),0.0309
+Implied MRP - free cash flow per share,0.0038
+Cost of equity (CAPM),0.0666
+Pre-tax cost of debt (model),0.0742
+Average YTW of public bonds,0.0433
+Average effective tax rate,0.2717
+Tax rate used,0.26
+WACC,0.0665
