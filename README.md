@@ -127,6 +127,6 @@ Because debt is only 1.3% of Costco's capital, the cost of debt barely moves the
 *Team project with three classmates · BFIN 423 Financial Management Cases*
 *Sources: Costco Form 10-K (2024), FactSet, Damodaran's Betas by Sector (NYU Stern)*
 
-[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Spokane Housing Market Analysis](https://github.com/thule3002/spokane-housing-market-analysis) · [Enigma 2.0 Portfolio](https://github.com/thule3002/enigma-portfolio-optimization) · [Back to my GitHub](https://github.com/thule3002)
+[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Spokane Housing Market Analysis](https://github.com/thule3002/spokane-housing-market-analysis) · [Enigma 2.0 Portfolio](https://github.com/thule3002/enigma-portfolio-optimization) · [Coffee Shop Customer Analysis](https://github.com/thule3002/coffee-shop-customer-analysis) · [Charles Book Club](https://github.com/thule3002/charles-book-club-classification) · [Back to my GitHub](https://github.com/thule3002)
 
 </div>
