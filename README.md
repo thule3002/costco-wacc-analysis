@@ -9,7 +9,7 @@
 ![CAPM](https://img.shields.io/badge/CAPM-F7E6D5?style=for-the-badge)
 ![Goal Seek](https://img.shields.io/badge/Goal%20Seek-EAE2F5?style=for-the-badge)
 
-**Gonzaga University · Spring 2025 · Team project**
+**Gonzaga University**
 
 [📊 See the result](#-a-look-at-the-result) · [📝 Report (PDF)](Costco-WACC-Report.pdf) · [📗 Excel model](Costco-WACC-Model.xlsx) · [📂 WACC inputs](data/wacc_inputs.csv) · [🌐 Case study](https://vuanhthule.com/project-costco-wacc.html)
 
